@@ -29,10 +29,22 @@ In Jupyter, open the notebooks in numerical order. To run a SQL question by itse
 | `powerbi/` | CSV model, relationship and page instructions, Power Query, DAX and theme |
 | `docs/Verification.md` | Verification scope and outstanding desktop checks |
 
-## Portfolio bullets
-
+## Project Highlights
 - Built a reproducible Python and SQLite pipeline for nine Olist sources, profiling keys and nulls and reconciling metrics across order, item, payment and review grains.
 - Wrote 33 executable SQLite business queries and produced verified analyses covering 96,478 delivered orders, RFM, cohorts, seller concentration, freight and delivery SLAs.
-- Prepared a four-page Power BI build package with typed sources, DAX measures and documented star-schema relationships. Update this bullet after personally building and testing the PBIX.
+- Prepared a four-page Power BI build package with typed sources, DAX measures and documented star-schema relationships. - Built a four-page Power BI report with DAX measures and a relational data model to analyze sales, customer retention, delivery performance, and product geography.
 
-For a GitHub portfolio, create an empty repo and push the source, notebooks, documentation, and selected permitted aggregate outputs. The bundled ignore rules keep generated database and CSV assets out by default. The project archive contains the database and derived outputs for local inspection.
+
+## Power BI Dashboard
+
+### 1. Executive Sales Overview
+![Executive Sales Overview](./01_Executive_Sales_Overview.png)
+
+### 2. Customer & Retention
+![Customer & Retention](./02_Customer_and_Retention.png)
+
+### 3. Logistics & Sellers
+![Logistics & Sellers](./03_Logistics_and_Sellers.png)
+
+### 4. Products & Geography
+![Products & Geography](./04_Products_and_Geography.png)
