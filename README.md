@@ -36,6 +36,7 @@ In Jupyter, open the notebooks in numerical order. To run a SQL question by itse
 
 
 ## Power BI Dashboard
+[Download the Power BI report (.pbix)](./Olist_Ecommerce_Analytics.pbix.pbix)
 
 ### 1. Executive Sales Overview
 ![Executive Sales Overview](./01_Executive_Sales_Overview.png)
